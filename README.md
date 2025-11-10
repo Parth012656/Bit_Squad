@@ -1,12 +1,14 @@
 # Team Name 2218 – Bit Squad  
-**Team Leader**: Parth Mantri  
+**Team Leader**: Apoorv Soni 
 **Team Members**:  
-- Parth Mantri – [parthmantri033@gmail.com]
-- Atharv Sharma – [hanusharma1552004@gmail.com]  
-- Manan Jaiswal – [mananjaiswal244@gmail.com]  
-- Arjun Parashar – [arjunparashar488@gmail.com]  
+- Apoorv Soni -
+- [apoorvs549@gmail.com]
+- Arjun Parashar – [arjunparashar488@gmail.com]
+- Arpith Shukla -
+[arpithshukla84@gmail.com]
 
-**Contact Email**: parthmantri033@gmail.com
+**Contact Email**: 
+apoorvs549@gmail.com
 
 ---
 
